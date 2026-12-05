@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.221",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.221/GestorIA-Servidor-0.5.221.zip",
-    "sha256": "f1903c0ff39ef7b809382f90148de38276555297166d48615dc90459a03b4df1",
-    "tamanho": 116254948,
-    "changelog": "Notas por WhatsApp (link com DANFE e XML) e codigo da unidade que acha o produto do fardo (parametro).",
+    "versao": "0.5.222",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.222/GestorIA-Servidor-0.5.222.zip",
+    "sha256": "9972b717cd54b5f7637c0324a277bfebf6e683336aef3d926e557699cecea569",
+    "tamanho": 116254950,
+    "changelog": "Ponto ou virgula valem como decimal nos valores digitados (11.99 nao vira mais 1199).",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "206cb92d",
-    "data": "2026-12-05T19:00:37.198Z"
+    "commit": "ec000c24",
+    "data": "2026-12-05T19:13:39.256Z"
   }
 }
