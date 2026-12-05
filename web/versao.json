@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.225",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.225/GestorIA-Servidor-0.5.225.zip",
-    "sha256": "5bfdb106d9e188d73a15348c9305641f3a3e96371e86025677deb381d2f4386e",
-    "tamanho": 116053548,
-    "changelog": "Etiqueta direto na impressora de cupom 80 mm (ESC/POS).",
+    "versao": "0.5.226",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.226/GestorIA-Servidor-0.5.226.zip",
+    "sha256": "5697a28b635b9a50de54038d06782d2ed65c3fc2508fce710db6b9284ff7eb5f",
+    "tamanho": 116055965,
+    "changelog": "Etiqueta de balcao na Consulta de produtos; escolha quando o codigo e de dois produtos; ordem alfabetica na entrada de nota.",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "e4856089",
-    "data": "2026-12-05T20:30:57.932Z"
+    "commit": "71ac2fd2",
+    "data": "2026-12-05T21:14:44.637Z"
   }
 }
