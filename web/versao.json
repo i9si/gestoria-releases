@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.219",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.219/GestorIA-Servidor-0.5.219.zip",
-    "sha256": "3c30995f0650adb22f4cf4b6d227c3129ebb8264811c6c7ecb2a63a7552eccb2",
-    "tamanho": 116243632,
-    "changelog": "Consulta de preco: Produto nao encontrado em texto discreto.",
+    "versao": "0.5.220",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.220/GestorIA-Servidor-0.5.220.zip",
+    "sha256": "a5cb55bba768aef75a68a7683ca57caf49ee78d063b518a1ba44ca179a7aeed9",
+    "tamanho": 116039684,
+    "changelog": "Entrada da nota: o preco de venda digitado nao some ao trocar o produto ou a conversao.",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "ac593002",
-    "data": "2026-12-05T18:10:35.936Z"
+    "commit": "075a8df6",
+    "data": "2026-12-05T18:39:20.466Z"
   }
 }
