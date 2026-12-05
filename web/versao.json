@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.223",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.223/GestorIA-Servidor-0.5.223.zip",
-    "sha256": "34d6b3cf11dc7168bef3818adf51b21e873fde6b1110facdc1284dee4e9b64a4",
-    "tamanho": 116051332,
-    "changelog": "Consulta de preco mostra o erro real; nota com o codigo do fardo liga ao produto da unidade (parametro).",
+    "versao": "0.5.224",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.224/GestorIA-Servidor-0.5.224.zip",
+    "sha256": "e39011c6c2a01ad8145d11b3df36b2cabd864c47d57b99a60ca29a3e7ef9b43d",
+    "tamanho": 116053004,
+    "changelog": "Etiqueta com dois precos (a vista com desconto e cartao), configuravel no modelo.",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "435fa5d7",
-    "data": "2026-12-05T19:39:48.962Z"
+    "commit": "26be6d20",
+    "data": "2026-12-05T20:03:12.773Z"
   }
 }
