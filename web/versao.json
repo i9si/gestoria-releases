@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.174",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.174/GestorIA-Servidor-0.5.174.zip",
-    "sha256": "fcb836622c5026b4a9cbae06d285bf45d6c7ee33fec760bb3a3044452b174b9f",
-    "tamanho": 113505624,
-    "changelog": "Produto marcado 'Vende no Vend9': o catalogo so manda o marcado; a carga marca o que veio do Vend9; produto novo daqui nasce desmarcado. Caixa no cadastro e filtro na lista (loja ligada). Carga respeita usa_grade do Vend9.",
+    "versao": "0.5.215",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.215/GestorIA-Servidor-0.5.215.zip",
+    "sha256": "16375a7c6379ce429866055fd89d22c43db7ecaa152793d86087d37943f245ef",
+    "tamanho": 116238851,
+    "changelog": "Consulta de preco no caixa (Ctrl+L), aviso de atualizacao no sininho, etiqueta com meio milimetro e parcelas da entrada de nota que nao somem.",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "14d6eee",
-    "data": "2026-10-26T01:18:47.546Z"
+    "commit": "c5457f1a",
+    "data": "2026-12-05T14:37:03.008Z"
   }
 }
