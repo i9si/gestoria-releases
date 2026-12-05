@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.215",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.215/GestorIA-Servidor-0.5.215.zip",
-    "sha256": "16375a7c6379ce429866055fd89d22c43db7ecaa152793d86087d37943f245ef",
-    "tamanho": 116238851,
-    "changelog": "Consulta de preco no caixa (Ctrl+L), aviso de atualizacao no sininho, etiqueta com meio milimetro e parcelas da entrada de nota que nao somem.",
+    "versao": "0.5.216",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.216/GestorIA-Servidor-0.5.216.zip",
+    "sha256": "05a3642785444b68db41c846e19a132e2256505757909f05e1ef93fed8f99000",
+    "tamanho": 116238883,
+    "changelog": "Nota de compra com mais de 10 dias: confirmar o recebimento direto em Ver produtos.",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "c5457f1a",
-    "data": "2026-12-05T14:37:03.008Z"
+    "commit": "bf9f29c5",
+    "data": "2026-12-05T16:10:45.592Z"
   }
 }
