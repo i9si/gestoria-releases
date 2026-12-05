@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.218",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.218/GestorIA-Servidor-0.5.218.zip",
-    "sha256": "c7c785af7659f13dfadb0b6ab07262d7900a752a1f893cd3217caaa52d13716b",
-    "tamanho": 116243568,
-    "changelog": "Consulta de preco: o foco fica no campo. ST de PE: tapete so e ST quando e de veiculo.",
+    "versao": "0.5.219",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.219/GestorIA-Servidor-0.5.219.zip",
+    "sha256": "3c30995f0650adb22f4cf4b6d227c3129ebb8264811c6c7ecb2a63a7552eccb2",
+    "tamanho": 116243632,
+    "changelog": "Consulta de preco: Produto nao encontrado em texto discreto.",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "be93b999",
-    "data": "2026-12-05T18:04:24.659Z"
+    "commit": "ac593002",
+    "data": "2026-12-05T18:10:35.936Z"
   }
 }
