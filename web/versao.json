@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.216",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.216/GestorIA-Servidor-0.5.216.zip",
-    "sha256": "05a3642785444b68db41c846e19a132e2256505757909f05e1ef93fed8f99000",
-    "tamanho": 116238883,
-    "changelog": "Nota de compra com mais de 10 dias: confirmar o recebimento direto em Ver produtos.",
+    "versao": "0.5.217",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.217/GestorIA-Servidor-0.5.217.zip",
+    "sha256": "95140b78c01c0172b4df0f66083c0fc82804f345bcdbbaa6f6b74acd7fde709a",
+    "tamanho": 116242345,
+    "changelog": "Venda por caixa ou unidade (parametro venda.caixa_e_unidade, desligado por padrao).",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "bf9f29c5",
-    "data": "2026-12-05T16:10:45.592Z"
+    "commit": "afd91195",
+    "data": "2026-12-05T17:52:08.836Z"
   }
 }
