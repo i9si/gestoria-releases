@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.228",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.228/GestorIA-Servidor-0.5.228.zip",
-    "sha256": "8b75db09781c8d25393c5448dc6ac0bc5536bca48b3849f3dff4e1b052e2d2a0",
-    "tamanho": 116057102,
-    "changelog": "Entrada de nota: campo para bipar o codigo de barras da unidade quando a nota traz so o da caixa.",
+    "versao": "0.5.229",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.229/GestorIA-Servidor-0.5.229.zip",
+    "sha256": "a12301ef1a56ddde476d5f84226b907dba6d16f8666f3b7e5b4f20f3d5b0075c",
+    "tamanho": 116057321,
+    "changelog": "Busca das Etiquetas acha pelo codigo da unidade o produto cadastrado com o codigo do fardo.",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "1e5908fd",
-    "data": "2026-12-05T22:08:33.792Z"
+    "commit": "ce10d591",
+    "data": "2026-12-05T22:13:50.745Z"
   }
 }
