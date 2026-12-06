@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.305",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.305/GestorIA-Servidor-0.5.305.zip",
-    "sha256": "8506d9f3ae498ca8d448de4cd6caebb392a362bd971a7aaefd5bc4b76926ba56",
-    "tamanho": 116081270,
-    "changelog": "Caixa por computador: com o parametro ligado, cada computador e um caixa separado, mesmo com o mesmo usuario (o caixa pergunta o numero na primeira vez). Atualizacao do sistema: com caixa aberto, da para Atualizar mesmo assim.",
+    "versao": "0.5.306",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.306/GestorIA-Servidor-0.5.306.zip",
+    "sha256": "e5dae18371c26079870db082a64e7f310688c040a0db58908bd394011a310ee1",
+    "tamanho": 116082709,
+    "changelog": "Cada janela com o proprio login (recarregar nao troca o usuario do caixa). Codigo de barras com zeros a esquerda: a nota liga ao produto que ja existe e o bipe acha o produto. Compras: botao Abrir cadastro ao lado do codigo de barras do item.",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "766975d6",
-    "data": "2026-12-06T18:47:46.135Z"
+    "commit": "97a9390b",
+    "data": "2026-12-06T20:30:54.702Z"
   }
 }
