@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.300",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.300/GestorIA-Servidor-0.5.300.zip",
-    "sha256": "0b834ee7c643b191742ca6521c79b1f377ca57fa13259abbb5a1e43e79d3a321",
-    "tamanho": 116065658,
-    "changelog": "Codigo da caixa (bipe da caixa lanca a caixa, da unidade lanca a unidade), preco da caixa na entrada da nota, codigo da unidade em todas as buscas, etiqueta na impressora de cupom, ST de PE para bebidas e derivados de trigo",
+    "versao": "0.5.301",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.301/GestorIA-Servidor-0.5.301.zip",
+    "sha256": "b958f4a0eebd8148bc3116106f0b0b7004b84016d36a5bba487ba7a133eebba3",
+    "tamanho": 116069501,
+    "changelog": "Sincronizacao com a nuvem mais segura: o envio nao corta mais uma nota no meio (produto e item vao juntos) e um envio abandonado nao grava por cima do mais novo",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "c1dc33c9",
-    "data": "2026-12-06T00:02:29.842Z"
+    "commit": "1fcb4d26",
+    "data": "2026-12-06T00:59:21.180Z"
   }
 }
