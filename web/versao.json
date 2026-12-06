@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.303",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.303/GestorIA-Servidor-0.5.303.zip",
-    "sha256": "dddc5ad9c7a1949ffd472804913481d9364a9ca9a150d06a06438141fd7b5331",
-    "tamanho": 116072374,
-    "changelog": "TEF: o Salvar TEF do Terminal e impressora liga tambem o TEF da filial; TEF / Pix pelo pinpad editavel em Parametros > Integracoes.",
+    "versao": "0.5.304",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.304/GestorIA-Servidor-0.5.304.zip",
+    "sha256": "7e52763ac0b1ad05db524e9e4da1f9350a362349fcbeefad24dca7730e91e2b6",
+    "tamanho": 116077553,
+    "changelog": "Compras: achar a nota pelo produto (nome ou codigo de barras, mostra o item e abre a nota nele). Consulta de produtos: botao Etiqueta com o modelo padrao da loja (parametro, desligado). Caixa: Esc fecha a pergunta Como este caixa vai vender.",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "c6974725",
-    "data": "2026-12-06T15:28:23.417Z"
+    "commit": "8f812300",
+    "data": "2026-12-06T18:08:41.652Z"
   }
 }
