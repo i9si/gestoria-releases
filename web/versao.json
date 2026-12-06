@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.306",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.306/GestorIA-Servidor-0.5.306.zip",
-    "sha256": "e5dae18371c26079870db082a64e7f310688c040a0db58908bd394011a310ee1",
-    "tamanho": 116082709,
-    "changelog": "Cada janela com o proprio login (recarregar nao troca o usuario do caixa). Codigo de barras com zeros a esquerda: a nota liga ao produto que ja existe e o bipe acha o produto. Compras: botao Abrir cadastro ao lado do codigo de barras do item.",
+    "versao": "0.5.308",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.308/GestorIA-Servidor-0.5.308.zip",
+    "sha256": "ec7eca7068cd0fa8a19fe59d1d6cb692f19d9d8ff4bd88e02bf956a8cb500961",
+    "tamanho": 116087153,
+    "changelog": "Cancelar venda com autorizacao de um superior (parametro). Entrada no estoque na conferencia, item por item (parametro). Aviso Nota ainda nao confirmada em Compras. Janela de versao nova a cada 10 minutos.",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "97a9390b",
-    "data": "2026-12-06T20:30:54.702Z"
+    "commit": "5a9633d9",
+    "data": "2026-12-06T22:40:50.949Z"
   }
 }
