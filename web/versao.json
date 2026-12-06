@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.302",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.302/GestorIA-Servidor-0.5.302.zip",
-    "sha256": "e5ec55190b0f6e52a6ee1557b1e5645adfb5b7222b69bbcc5f2e0fa1c73c1e7e",
-    "tamanho": 116072207,
-    "changelog": "Entrada de nota: mesmo preco em varios itens (unidade e caixa) de uma vez. Chat do suporte tambem no servidor local.",
+    "versao": "0.5.303",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.303/GestorIA-Servidor-0.5.303.zip",
+    "sha256": "dddc5ad9c7a1949ffd472804913481d9364a9ca9a150d06a06438141fd7b5331",
+    "tamanho": 116072374,
+    "changelog": "TEF: o Salvar TEF do Terminal e impressora liga tambem o TEF da filial; TEF / Pix pelo pinpad editavel em Parametros > Integracoes.",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "2f51c974",
-    "data": "2026-12-06T11:02:20.756Z"
+    "commit": "c6974725",
+    "data": "2026-12-06T15:28:23.417Z"
   }
 }
