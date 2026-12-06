@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.304",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.304/GestorIA-Servidor-0.5.304.zip",
-    "sha256": "7e52763ac0b1ad05db524e9e4da1f9350a362349fcbeefad24dca7730e91e2b6",
-    "tamanho": 116077553,
-    "changelog": "Compras: achar a nota pelo produto (nome ou codigo de barras, mostra o item e abre a nota nele). Consulta de produtos: botao Etiqueta com o modelo padrao da loja (parametro, desligado). Caixa: Esc fecha a pergunta Como este caixa vai vender.",
+    "versao": "0.5.305",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.305/GestorIA-Servidor-0.5.305.zip",
+    "sha256": "8506d9f3ae498ca8d448de4cd6caebb392a362bd971a7aaefd5bc4b76926ba56",
+    "tamanho": 116081270,
+    "changelog": "Caixa por computador: com o parametro ligado, cada computador e um caixa separado, mesmo com o mesmo usuario (o caixa pergunta o numero na primeira vez). Atualizacao do sistema: com caixa aberto, da para Atualizar mesmo assim.",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "8f812300",
-    "data": "2026-12-06T18:08:41.652Z"
+    "commit": "766975d6",
+    "data": "2026-12-06T18:47:46.135Z"
   }
 }
