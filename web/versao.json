@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.301",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.301/GestorIA-Servidor-0.5.301.zip",
-    "sha256": "b958f4a0eebd8148bc3116106f0b0b7004b84016d36a5bba487ba7a133eebba3",
-    "tamanho": 116069501,
-    "changelog": "Sincronizacao com a nuvem mais segura: o envio nao corta mais uma nota no meio (produto e item vao juntos) e um envio abandonado nao grava por cima do mais novo",
+    "versao": "0.5.302",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.302/GestorIA-Servidor-0.5.302.zip",
+    "sha256": "e5ec55190b0f6e52a6ee1557b1e5645adfb5b7222b69bbcc5f2e0fa1c73c1e7e",
+    "tamanho": 116072207,
+    "changelog": "Entrada de nota: mesmo preco em varios itens (unidade e caixa) de uma vez. Chat do suporte tambem no servidor local.",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "1fcb4d26",
-    "data": "2026-12-06T00:59:21.180Z"
+    "commit": "2f51c974",
+    "data": "2026-12-06T11:02:20.756Z"
   }
 }
