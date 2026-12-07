@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.308",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.308/GestorIA-Servidor-0.5.308.zip",
-    "sha256": "ec7eca7068cd0fa8a19fe59d1d6cb692f19d9d8ff4bd88e02bf956a8cb500961",
-    "tamanho": 116087153,
-    "changelog": "Cancelar venda com autorizacao de um superior (parametro). Entrada no estoque na conferencia, item por item (parametro). Aviso Nota ainda nao confirmada em Compras. Janela de versao nova a cada 10 minutos.",
+    "versao": "0.5.309",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.309/GestorIA-Servidor-0.5.309.zip",
+    "sha256": "98226e528dadc212b64f0963bd3554533665bfbb4989c90114acf1d557b3d286",
+    "tamanho": 116087501,
+    "changelog": "Correcao: o caixa de uma operadora podia virar o usuario administrador sozinho depois de algum tempo (sessao renovada guardada no cache do navegador).",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "5a9633d9",
-    "data": "2026-12-06T22:40:50.949Z"
+    "commit": "84103b43",
+    "data": "2026-12-07T13:42:03.463Z"
   }
 }
