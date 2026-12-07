@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.309",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.309/GestorIA-Servidor-0.5.309.zip",
-    "sha256": "98226e528dadc212b64f0963bd3554533665bfbb4989c90114acf1d557b3d286",
-    "tamanho": 116087501,
-    "changelog": "Correcao: o caixa de uma operadora podia virar o usuario administrador sozinho depois de algum tempo (sessao renovada guardada no cache do navegador).",
+    "versao": "0.5.310",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.310/GestorIA-Servidor-0.5.310.zip",
+    "sha256": "7a3b3467f10557c09156338d2f836bce1f7d93a6217812d1a37e639d616885ce",
+    "tamanho": 116093052,
+    "changelog": "Nota recusada por GTIN de prefixo invalido (882): sai sem o GTIN e, se a SEFAZ recusar, reenvia sozinha. Informar ou trocar o cliente da venda sem nota. Venda em espera no caixa (parametro). Atualizar sincroniza sozinho antes. Ajuda: entrega paga em dinheiro e devolvida no PIX.",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "84103b43",
-    "data": "2026-12-07T13:42:03.463Z"
+    "commit": "23d6666c",
+    "data": "2026-12-07T18:04:25.349Z"
   }
 }
