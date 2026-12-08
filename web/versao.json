@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.315",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.315/GestorIA-Servidor-0.5.315.zip",
-    "sha256": "0a573c469e92374c78ef5cea44c9df029f2ff27c8753e3b820fd41fcd1ec74d3",
-    "tamanho": 116354957,
-    "changelog": "Autoatendimento: teclado do supervisor com maiusculas e simbolos; avisos de erro no meio da tela com OK e Chamar atendente.",
+    "versao": "0.5.316",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.316/GestorIA-Servidor-0.5.316.zip",
+    "sha256": "2b9f6d0568a4caa2d8c3113c6e55539a2f9a6b20e479f10af4797019794b06b4",
+    "tamanho": 116355233,
+    "changelog": "Autoatendimento: o codigo de barras da caixa (display) lanca a caixa pelo preco da caixa.",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "007306d6",
-    "data": "2026-12-08T21:05:26.098Z"
+    "commit": "8b52e2da",
+    "data": "2026-12-08T21:42:53.719Z"
   }
 }
