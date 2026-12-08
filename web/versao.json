@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.313",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.313/GestorIA-Servidor-0.5.313.zip",
-    "sha256": "286f09b66fc84d50d7dda4e83b846b45b7d51d9576eff0f02fb3a0b535a96374",
-    "tamanho": 116340736,
-    "changelog": "Cadastro com Unidade e Caixa; preço de venda na nota já lançada (parâmetro); filtro por mês em Compras; Livro de vendas em lista; chassi de 6 a 17",
+    "versao": "0.5.314",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.314/GestorIA-Servidor-0.5.314.zip",
+    "sha256": "980f432a08c530a30826bf34257dad580e4541331df91256e18e94c2b83a42c3",
+    "tamanho": 116346027,
+    "changelog": "Produto em unidade e em caixa: abas Unidade e Caixa (display) no cadastro, com descrição, código de barras, custo e preço de cada uma; o caixa lança a caixa pelo código dela",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "8563c045",
-    "data": "2026-12-08T18:20:12.605Z"
+    "commit": "caebb767",
+    "data": "2026-12-08T19:38:44.370Z"
   }
 }
