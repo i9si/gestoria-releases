@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.312",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.312/GestorIA-Servidor-0.5.312.zip",
-    "sha256": "1afa7188fa6e95afba5c1ee6fb9a1df71f7284f528e6c4f82052d3375eb0141e",
-    "tamanho": 116102651,
-    "changelog": "Sangria, suprimento e saidas do caixa com a senha do supervisor (parametro desligado por padrao). Formas de venda do produto (unidade, centena, milheiro) com o preco das avulsas pelo valor do pacote. Transporte da NF-e avisa quando o peso vem sem a quantidade de volumes.",
+    "versao": "0.5.313",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.313/GestorIA-Servidor-0.5.313.zip",
+    "sha256": "286f09b66fc84d50d7dda4e83b846b45b7d51d9576eff0f02fb3a0b535a96374",
+    "tamanho": 116340736,
+    "changelog": "Cadastro com Unidade e Caixa; preço de venda na nota já lançada (parâmetro); filtro por mês em Compras; Livro de vendas em lista; chassi de 6 a 17",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "67e3c179",
-    "data": "2026-12-07T19:40:03.098Z"
+    "commit": "8563c045",
+    "data": "2026-12-08T18:20:12.605Z"
   }
 }
