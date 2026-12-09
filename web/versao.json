@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.318",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.318/GestorIA-Servidor-0.5.318.zip",
-    "sha256": "5f01b23386cb79284b297036b87b078a5294e36b5ea5f61d31ef72836c302983",
-    "tamanho": 116374334,
-    "changelog": "Self-checkout (TEF): so a via do cliente, cupom fiscal sempre, 5 toques no canto para fechar, 'Procurando o produto', pergunta do CPF antes do teclado, chamado de ajuda nos caixas e atualizacao sozinha quando ninguem usa.",
+    "versao": "0.5.319",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.319/GestorIA-Servidor-0.5.319.zip",
+    "sha256": "d4b3c957aa8a3df520e3a0feebdd429edbb1cbabbf61f2e59d6486e5d753ff85",
+    "tamanho": 116382301,
+    "changelog": "Caixa: a senha do supervisor na sangria vale mesmo com o caixa aberto; autoatendimento com desligar, reiniciar e atualizar no menu do supervisor",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "cae1e680",
-    "data": "2026-12-09T21:03:50.878Z"
+    "commit": "74307626",
+    "data": "2026-12-09T23:04:01.378Z"
   }
 }
