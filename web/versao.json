@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.317",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.317/GestorIA-Servidor-0.5.317.zip",
-    "sha256": "137c22aa64ce90575ef6c2f1565bcc2c94b0dcbb5bf43918c817521e4caae4d9",
-    "tamanho": 116355273,
-    "changelog": "As buscas acham o produto pelo codigo de barras da caixa (display).",
+    "versao": "0.5.318",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.318/GestorIA-Servidor-0.5.318.zip",
+    "sha256": "5f01b23386cb79284b297036b87b078a5294e36b5ea5f61d31ef72836c302983",
+    "tamanho": 116374334,
+    "changelog": "Self-checkout (TEF): so a via do cliente, cupom fiscal sempre, 5 toques no canto para fechar, 'Procurando o produto', pergunta do CPF antes do teclado, chamado de ajuda nos caixas e atualizacao sozinha quando ninguem usa.",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "c6635246",
-    "data": "2026-12-08T21:54:19.789Z"
+    "commit": "cae1e680",
+    "data": "2026-12-09T21:03:50.878Z"
   }
 }
