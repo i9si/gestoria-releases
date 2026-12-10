@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.320",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.320/GestorIA-Servidor-0.5.320.zip",
-    "sha256": "b863509f758048377097d0f75792fa6434db506befa80624d65467801daad63c",
-    "tamanho": 116383980,
-    "changelog": "Autoatendimento: tela para monitor em pé, tela inicial animada e o programa do caixa se atualiza sozinho quando ninguém está usando.",
+    "versao": "0.5.321",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.321/GestorIA-Servidor-0.5.321.zip",
+    "sha256": "b61a4205fe8c6a336a19f7568e0b8ecedfbaa28779ab9e78c69d34a53f29316f",
+    "tamanho": 116413906,
+    "changelog": "Atualizacao com os caixas abertos (a loja para so 2 a 3 segundos); entrada de NF-e: nome do produto editavel na linha e custo em lote; copia das importacoes; correcoes de precos pela Central.",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "42b187c5",
-    "data": "2026-12-10T00:55:07.917Z"
+    "commit": "b461ed44",
+    "data": "2026-12-10T16:25:17.666Z"
   }
 }
