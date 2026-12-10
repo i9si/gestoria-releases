@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.319",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.319/GestorIA-Servidor-0.5.319.zip",
-    "sha256": "d4b3c957aa8a3df520e3a0feebdd429edbb1cbabbf61f2e59d6486e5d753ff85",
-    "tamanho": 116382301,
-    "changelog": "Caixa: a senha do supervisor na sangria vale mesmo com o caixa aberto; autoatendimento com desligar, reiniciar e atualizar no menu do supervisor",
+    "versao": "0.5.320",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.320/GestorIA-Servidor-0.5.320.zip",
+    "sha256": "b863509f758048377097d0f75792fa6434db506befa80624d65467801daad63c",
+    "tamanho": 116383980,
+    "changelog": "Autoatendimento: tela para monitor em pé, tela inicial animada e o programa do caixa se atualiza sozinho quando ninguém está usando.",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "74307626",
-    "data": "2026-12-09T23:04:01.378Z"
+    "commit": "42b187c5",
+    "data": "2026-12-10T00:55:07.917Z"
   }
 }
