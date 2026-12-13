@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.325",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.325/GestorIA-Servidor-0.5.325.zip",
-    "sha256": "901fc75f98028bd968d04bf07ca7ce9696b5cada503238398b3cd725f71736d0",
-    "tamanho": 122477487,
-    "changelog": "Self-checkout: supervisor pode entrar com o PIN (parametro, desligado). Na tela do Obrigado os quadros das cameras nao cobrem mais o cupom.",
+    "versao": "0.5.326",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.326/GestorIA-Servidor-0.5.326.zip",
+    "sha256": "0c012597ecf50f6992a9048ac0db2dc1aa8e113c8f289e193d295c0587538632",
+    "tamanho": 122477806,
+    "changelog": "Self-checkout: cupom abaixo das cameras na tela do Obrigado; Meu PIN no menu do usuario quando o PIN do supervisor esta ligado.",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "d300fde8",
-    "data": "2026-12-13T22:40:56.745Z"
+    "commit": "c9cfc627",
+    "data": "2026-12-13T23:45:05.893Z"
   }
 }
