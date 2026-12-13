@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.323",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.323/GestorIA-Servidor-0.5.323.zip",
-    "sha256": "de6f2cdcb966bf6419331ea5b87a850bdf98d1abd98910d888ed8ce1927653da",
-    "tamanho": 122475699,
-    "changelog": "Fura-fila: o funcionário faz o pedido pelo celular, lendo os códigos com a câmera, e o caixa importa com F1 (desligado; Parâmetros do sistema > Caixa e vendas). TEF: dois caixas com o mesmo número não desfazem mais o pagamento um do outro.",
+    "versao": "0.5.324",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.324/GestorIA-Servidor-0.5.324.zip",
+    "sha256": "02baf323ba96b6bc0864213799d44d13a9670e7c27dff2b206931e5cd2693817",
+    "tamanho": 122475890,
+    "changelog": "Etiquetas: novo parâmetro para a busca do painel de Etiquetas trazer 1 cópia em vez da quantidade em estoque (desligado; Parâmetros do sistema > Caixa e vendas).",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "00e397e6",
-    "data": "2026-12-12T22:43:13.489Z"
+    "commit": "2ebb82ae",
+    "data": "2026-12-13T15:16:29.912Z"
   }
 }
