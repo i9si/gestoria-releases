@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.328",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.328/GestorIA-Servidor-0.5.328.zip",
-    "sha256": "21217ebd6848ced6f91e941959ed08aa003f351e648d74a7d4480529add582cd",
-    "tamanho": 122481211,
-    "changelog": "Usuario 'Nao trabalha no caixa' (nao abre caixa nem vende, mesmo administrador); busca do Estoque com o codigo exato primeiro; SPED: inventario de ST com valor e conta do estoque.",
+    "versao": "0.5.329",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.329/GestorIA-Servidor-0.5.329.zip",
+    "sha256": "24125cdfca73233e890e5cf104ab13870d0c6f94262db4b0b6c6758ea0cbd047",
+    "tamanho": 122481447,
+    "changelog": "Caixa: quem esta marcado 'Nao trabalha no caixa' ve o aviso no lugar do Abrir caixa; mensagem com acento.",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "b1b059e4",
-    "data": "2026-12-14T15:44:31.789Z"
+    "commit": "3fb175a9",
+    "data": "2026-12-14T18:06:39.626Z"
   }
 }
