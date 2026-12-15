@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.331",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.331/GestorIA-Servidor-0.5.331.zip",
-    "sha256": "f9138fbaa4a4c004279308b247d04912fa75294a359832db9dd6b9fe76f94cbc",
-    "tamanho": 122506372,
-    "changelog": "Promocoes: leve X pague Y misturando produtos de um grupo (sai de graca o mais barato) e brinde por combo, no caixa e no autoatendimento; relatorio do que foi dado no periodo.",
+    "versao": "0.5.332",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.332/GestorIA-Servidor-0.5.332.zip",
+    "sha256": "14e96c16ec9a13335cfc104b29b4a8d25275f13c86e1e24ba4ef0d05253568ec",
+    "tamanho": 122510190,
+    "changelog": "Autoatendimento com a versao do programa em letra maior; kardex com o numero da nota junto da venda; busca de produto com codigo, referencia, estoque e preco mais fortes.",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "7dd032d5",
-    "data": "2026-12-15T13:57:08.107Z"
+    "commit": "92fa0529",
+    "data": "2026-12-15T19:26:36.968Z"
   }
 }
