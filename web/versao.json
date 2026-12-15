@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.334",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.334/GestorIA-Servidor-0.5.334.zip",
-    "sha256": "e0bacaf08e422aeb7c13c7f780c3251e1e8a352fcc70457b3574dad03c38bf00",
-    "tamanho": 122516854,
-    "changelog": "Autoatendimento: produto de peso pode vender como unidade (parametro); busca do Contas a pagar pelo DDA",
+    "versao": "0.5.335",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.335/GestorIA-Servidor-0.5.335.zip",
+    "sha256": "a6ea77a4faaa18423499e41dbdbb00c366acfddbff07f7e8ca3aebf000544512",
+    "tamanho": 122517489,
+    "changelog": "Historico de caixa: Caixas de hoje, um botao por caixa",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "0cae7ea0",
-    "data": "2026-12-15T22:41:58.132Z"
+    "commit": "69e046a4",
+    "data": "2026-12-15T23:08:26.926Z"
   }
 }
