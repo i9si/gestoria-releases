@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.333",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.333/GestorIA-Servidor-0.5.333.zip",
-    "sha256": "36ec92f35f9bb7e459416a404893887eaba4ebbc427ffa493ba3f18b6f245af3",
-    "tamanho": 122516179,
-    "changelog": "Contas a receber: busca pela NF-e e envio dos boletos marcados; Contas a pagar: achar o boleto do DDA pelo valor, CNPJ ou NF-e; desconto em % no F9/F10",
+    "versao": "0.5.334",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.334/GestorIA-Servidor-0.5.334.zip",
+    "sha256": "e0bacaf08e422aeb7c13c7f780c3251e1e8a352fcc70457b3574dad03c38bf00",
+    "tamanho": 122516854,
+    "changelog": "Autoatendimento: produto de peso pode vender como unidade (parametro); busca do Contas a pagar pelo DDA",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "a902877e",
-    "data": "2026-12-15T21:00:35.231Z"
+    "commit": "0cae7ea0",
+    "data": "2026-12-15T22:41:58.132Z"
   }
 }
