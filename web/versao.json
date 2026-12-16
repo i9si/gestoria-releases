@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.335",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.335/GestorIA-Servidor-0.5.335.zip",
-    "sha256": "a6ea77a4faaa18423499e41dbdbb00c366acfddbff07f7e8ca3aebf000544512",
-    "tamanho": 122517489,
-    "changelog": "Historico de caixa: Caixas de hoje, um botao por caixa",
+    "versao": "0.5.336",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.336/GestorIA-Servidor-0.5.336.zip",
+    "sha256": "6d8fb2a5146b7026ae9918ec74c0f3f5f22a987f18159d5be67d0d1b6b934b5b",
+    "tamanho": 122526104,
+    "changelog": "Desconto: o arredondamento do centavo nao pede mais a senha",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "69e046a4",
-    "data": "2026-12-15T23:08:26.926Z"
+    "commit": "23692d29",
+    "data": "2026-12-16T12:19:18.268Z"
   }
 }
