@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.336",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.336/GestorIA-Servidor-0.5.336.zip",
-    "sha256": "6d8fb2a5146b7026ae9918ec74c0f3f5f22a987f18159d5be67d0d1b6b934b5b",
-    "tamanho": 122526104,
-    "changelog": "Desconto: o arredondamento do centavo nao pede mais a senha",
+    "versao": "0.5.337",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.337/GestorIA-Servidor-0.5.337.zip",
+    "sha256": "0a4dab5ef46039bb49d0f9b4fd19226f196401c4823e049f13988be3ff5f94da",
+    "tamanho": 122551944,
+    "changelog": "Entrada de nota: abas Display e Unidade com nome proprio do display (parametro compra.unidade_e_display); NF-e pela Central completa o cliente e cria produto pelo modelo; pre-venda antiga sem titulo.",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "23692d29",
-    "data": "2026-12-16T12:19:18.268Z"
+    "commit": "61457b87",
+    "data": "2026-12-16T16:04:57.309Z"
   }
 }
