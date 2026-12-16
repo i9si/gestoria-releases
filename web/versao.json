@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.338",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.338/GestorIA-Servidor-0.5.338.zip",
-    "sha256": "3076cd4633b57fc32699d3cba81d51ff91b773aa76ef09c7532e52742f3c6367",
-    "tamanho": 122587629,
-    "changelog": "Entrada de nota: na aba Display, unidades no display (com a sugestao do nome), codigo, custo e preco do display editaveis. Ligar item: o codigo exato vem primeiro. Conferencia fiscal pelo item do CEST.",
+    "versao": "0.5.339",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.339/GestorIA-Servidor-0.5.339.zip",
+    "sha256": "42d56d661d54555a932aa70388baa3964402678e954eb16438728be635d56202",
+    "tamanho": 122593824,
+    "changelog": "Entrada de nota: campo de unidades no display vazio mostra '?'. NF-e/NFC-e: numero inutilizado por outro sistema (206) passa sozinho para o proximo. Cupom: opcao de mostrar o codigo do produto ou o codigo de barras na frente do item. ST de PE pelo Decreto 42.563/2015 (material de construcao e eletrico). Boletos na NF-e e Financeiro da venda. Instalador do TEF corrigido.",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "8af185d6",
-    "data": "2026-12-16T20:01:01.111Z"
+    "commit": "8e78ff3b",
+    "data": "2026-12-16T21:54:52.519Z"
   }
 }
