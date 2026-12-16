@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.337",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.337/GestorIA-Servidor-0.5.337.zip",
-    "sha256": "0a4dab5ef46039bb49d0f9b4fd19226f196401c4823e049f13988be3ff5f94da",
-    "tamanho": 122551944,
-    "changelog": "Entrada de nota: abas Display e Unidade com nome proprio do display (parametro compra.unidade_e_display); NF-e pela Central completa o cliente e cria produto pelo modelo; pre-venda antiga sem titulo.",
+    "versao": "0.5.338",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.338/GestorIA-Servidor-0.5.338.zip",
+    "sha256": "3076cd4633b57fc32699d3cba81d51ff91b773aa76ef09c7532e52742f3c6367",
+    "tamanho": 122587629,
+    "changelog": "Entrada de nota: na aba Display, unidades no display (com a sugestao do nome), codigo, custo e preco do display editaveis. Ligar item: o codigo exato vem primeiro. Conferencia fiscal pelo item do CEST.",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "61457b87",
-    "data": "2026-12-16T16:04:57.309Z"
+    "commit": "8af185d6",
+    "data": "2026-12-16T20:01:01.111Z"
   }
 }
