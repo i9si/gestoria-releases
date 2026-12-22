@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.340",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.340/GestorIA-Servidor-0.5.340.zip",
-    "sha256": "00cb0c8236e335959bb9e61978f64819daff944d5bd6f262a89d07e6bfec42c5",
-    "tamanho": 122605596,
-    "changelog": "Nota de compra: opcao para desligar a grade na nota (vela de numero 0 a 9); tela preta ao abrir venda com codigo no cupom corrigida; tela que quebra recarrega sozinha; pre-venda com produto renomeado salva; estorno visivel em Contas a pagar.",
+    "versao": "0.5.341",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.341/GestorIA-Servidor-0.5.341.zip",
+    "sha256": "26f6c1e276a0f3a831a2efc5eaa0d334d00a8aa60733bcc9844320c6405b6d53",
+    "tamanho": 122944454,
+    "changelog": "Busca de produto e bipe do caixa bem mais rapidos com muitos produtos; estatisticas do banco refeitas ao ligar depois de queda de energia; backup completo no expediente quando o ultimo tem mais de 24 h; abertura do caixa com fundo fixo (parametro); impressao da venda antiga; cupom da venda junto do comprovante de servicos.",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "7568b710",
-    "data": "2026-12-17T20:16:18.200Z"
+    "commit": "739a3a2e",
+    "data": "2026-12-22T15:51:14.383Z"
   }
 }
