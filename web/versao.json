@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.341",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.341/GestorIA-Servidor-0.5.341.zip",
-    "sha256": "26f6c1e276a0f3a831a2efc5eaa0d334d00a8aa60733bcc9844320c6405b6d53",
-    "tamanho": 122944454,
-    "changelog": "Busca de produto e bipe do caixa bem mais rapidos com muitos produtos; estatisticas do banco refeitas ao ligar depois de queda de energia; backup completo no expediente quando o ultimo tem mais de 24 h; abertura do caixa com fundo fixo (parametro); impressao da venda antiga; cupom da venda junto do comprovante de servicos.",
+    "versao": "0.5.342",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.342/GestorIA-Servidor-0.5.342.zip",
+    "sha256": "bbc232b67c2b660591e5d28ad4fe556135b6a7f1413342e09844dbf8a2d4cb89",
+    "tamanho": 122947883,
+    "changelog": "Caixa: com o parametro caixa.perguntar_cupom, a venda com cartao ou Pix pergunta se imprime o cupom (TEF so a via do cliente, so no Sim). Acao ligar_nfe e estoque zerado pela Central.",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "739a3a2e",
-    "data": "2026-12-22T15:51:14.383Z"
+    "commit": "24b9537b",
+    "data": "2026-12-22T19:01:14.824Z"
   }
 }
