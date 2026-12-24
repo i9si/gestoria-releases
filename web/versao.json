@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.343",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.343/GestorIA-Servidor-0.5.343.zip",
-    "sha256": "b3cc15d656c8dd4ed8d0fe8fe4d5b58505f5c3d685c2d01da5bfd64ab500b68a",
-    "tamanho": 122969937,
-    "changelog": "Caixa com o servidor da loja desligado ao abrir: mostra Sem conexao com o servidor da loja e entra sozinho quando ele volta, sem pedir a senha. Correcoes do IBPT e da importacao.",
+    "versao": "0.5.344",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.344/GestorIA-Servidor-0.5.344.zip",
+    "sha256": "82fb5446f65861883e76cd36b5d8b95009982000ef8b49267399bb1ff335a124",
+    "tamanho": 122979223,
+    "changelog": "Caixa: venda finalizada so com a pergunta de imprimir (parametro, desligado); tema trocado na filial (parametro, desligado); embalagem e descricao longa do Genesis",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "5a18fa67",
-    "data": "2026-12-23T13:20:31.786Z"
+    "commit": "35d390d7",
+    "data": "2026-12-24T00:33:42.721Z"
   }
 }
