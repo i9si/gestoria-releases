@@ -1,13 +1,13 @@
 {
   "servidor": {
-    "versao": "0.5.344",
-    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.344/GestorIA-Servidor-0.5.344.zip",
-    "sha256": "82fb5446f65861883e76cd36b5d8b95009982000ef8b49267399bb1ff335a124",
-    "tamanho": 122979223,
-    "changelog": "Caixa: venda finalizada so com a pergunta de imprimir (parametro, desligado); tema trocado na filial (parametro, desligado); embalagem e descricao longa do Genesis",
+    "versao": "0.5.345",
+    "url_zip": "https://github.com/i9si/gestoria-releases/releases/download/web-servidor-v0.5.345/GestorIA-Servidor-0.5.345.zip",
+    "sha256": "a93ebf8c15830c5528266147784e43a907df7b6e4d2a189df46cd68994c825a9",
+    "tamanho": 122926334,
+    "changelog": "O servidor da loja recebe da Atendi9 a correcao do NCM dos produtos e o reenvio dos cupons recusados por causa dele. Venda por caixa com total exato ao centavo e bipe seguro com a pergunta ou a janela Quantidade aberta.",
     "obrigatorio": false,
     "minima": "0.1.0",
-    "commit": "35d390d7",
-    "data": "2026-12-24T00:33:42.721Z"
+    "commit": "f14bd89a",
+    "data": "2026-12-30T17:18:51.195Z"
   }
 }
